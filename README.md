@@ -108,5 +108,4 @@ This project is intended for educational and testing purposes only.
 ### Credits
 
 - **Developer:** Shalmali Bichkar
-- **Contributor:** Rutvik Barbhai ([@rutvikbarbhai](https://github.com/rutvikbarbhai))
-- **Collaborator:** Vishal Vanjani
+- **Contributors:** Rutvik Barbhai ([@rutvikbarbhai](https://github.com/rutvikbarbhai)), Vishal Vanjani
