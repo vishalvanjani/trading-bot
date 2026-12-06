@@ -105,4 +105,8 @@ This project is intended for educational and testing purposes only.
 - It uses the Binance Futures Testnet, not real funds.
 - Trading in live markets involves financial risk.
 
+### Credits
 
+- **Developer:** Shalmali Bichkar
+- **Contributor:** Rutvik Barbhai ([@rutvikbarbhai](https://github.com/rutvikbarbhai))
+- **Collaborator:** Vishal Vanjani
